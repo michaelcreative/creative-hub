@@ -1,0 +1,10 @@
+{
+  "install": "[ ! -d '/agent/repos/creative-hub' ] || cd '/agent/repos/creative-hub' || exit $?\necho \"Logdex workspace ready\"",
+  "start": "[ ! -d '/agent/repos/creative-hub' ] || cd '/agent/repos/creative-hub' || exit $?\npython3 -m http.server 8080 --bind 127.0.0.1 --directory apps/web",
+  "ports": [
+    {
+      "name": "web",
+      "port": 8080
+    }
+  ]
+}
